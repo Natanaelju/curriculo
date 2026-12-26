@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="Analista de Dados Pleno & Líder de Equipe | Web Analytics, GA4, GTM Avançado, BigQuery, SQL, Python, Power BI, Looker e IA Aplicada." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Natanael Rosa — Analista de Dados Pleno" />
+  <meta property="og:description" content="Currículo interativo: Web Analytics, BI, CRO, Retail Media e Inteligência Artificial." />
+  <title>Natanael Rosa — Analista de Dados Pleno (Motion Edition)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0a0a0b;
+      --bg-elev: rgba(10, 10, 11, 0.82);
+      --ink: #f4f4f0;
+      --ink-soft: #b2b2ab;
+      --ink-muted: #70706a;
+      --rule: rgba(244, 244, 240, 0.12);
+      --rule-strong: rgba(244, 244, 240, 0.28);
+      --spot: rgba(244, 244, 240, 0.045);
+      --accent: #c6f135;
+      --accent-ink: #0a0a0b;
+      --sans: "Space Grotesk", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+      --spring: cubic-bezier(0.16, 1, 0.3, 1);
+      --spring-bounce: cubic-bezier(0.22, 1.25, 0.36, 1);
+    }
+
+    html[data-theme="light"] {
+      --bg: #f6f6f2;
+      --bg-elev: rgba(246, 246, 242, 0.88);
+      --ink: #111110;
+      --ink-soft: #484844;
+      --ink-muted: #74746e;
+      --rule: rgba(17, 17, 16, 0.12);
+      --rule-strong: rgba(17, 17, 16, 0.3);
+      --spot: rgba(17, 17, 16, 0.035);
+      --accent: #1d4ed8;
+      --accent-ink: #ffffff;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      transition: background 0.45s var(--spring), color 0.45s var(--spring);
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    ::selection {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    /* Hairline scroll progress rail */
+    .progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      z-index: 120;
+      background: transparent;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 100%;
+      background: var(--accent);
+      transform-origin: 0 50%;
+      transform: scaleX(0);
+    }
+
+    /* Top Telemetry Header */
+    header.hud {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      padding: 15px clamp(20px, 4vw, 56px);
+      background: var(--bg-elev);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--rule);
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .hud-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .hud-pulse {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      animation: beat 2.2s ease-in-out infinite;
+    }
+    @keyframes beat {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(0.55); opacity: 0.4; }
+    }
+    .hud-chapters {
+      display: flex;
+      gap: 20px;
+      position: relative;
+    }
+    .hud-chapters a {
+      color: var(--ink-muted);
+      transition: color 0.25s ease;
+    }
+    .hud-chapters a.active,
+    .hud-chapters a:hover {
+      color: var(--ink);
+    }
+    .hud-chapters a.active::before {
+      content: "• ";
+      color: var(--accent);
+    }
+    .hud-right {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 14px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .hud-btn {
+      background: none;
+      border: none;
+      color: var(--ink-muted);
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      cursor: pointer;
+      padding-bottom: 1px;
+      border-bottom: 1px solid transparent;
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+    .hud-btn:hover,
+    .hud-btn.active {
+      color: var(--ink);
+      border-bottom-color: var(--accent);
+    }
+
+    main {
+      padding: 0 clamp(20px, 4vw, 56px);
+    }
+
+    /* Kinetic Hero */
+    .hero {
+      min-height: calc(100vh - 54px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: clamp(32px, 5vw, 56px) 0 clamp(28px, 4vw, 44px);
+      border-bottom: 1px solid var(--rule-strong);
+      position: relative;
+    }
+    .hero-top-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+    .hero-center {
+      margin: auto 0;
+      padding: clamp(36px, 6vw, 72px) 0;
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      margin-bottom: 18px;
+      overflow: hidden;
+    }
+    .slot-window {
+      display: inline-block;
+      height: 1.35em;
+      overflow: hidden;
+      vertical-align: bottom;
+      color: var(--accent);
+      font-weight: 500;
+    }
+    .slot-track {
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.7s var(--spring);
+    }
+    .slot-track span {
+      height: 1.35em;
+      line-height: 1.35em;
+      display: block;
+    }
+
+    .hero-name {
+      font-size: clamp(4.2rem, 13vw, 12.6rem);
+      line-height: 0.88;
+      letter-spacing: -0.045em;
+      font-weight: 500;
+      will-change: transform;
+    }
+    .hero-name .row {
+      display: block;
+      overflow: hidden;
+    }
+    .hero-name .word {
+      display: inline-block;
+      transform: translateY(110%);
+      opacity: 0;
+      animation: springUp 1s var(--spring) forwards;
+    }
+    .hero-name .row:nth-child(2) .word {
+      font-family: var(--serif);
+      font-style: italic;
+      font-weight: 400;
+      font-size: 1.08em;
+      animation-delay: 0.12s;
+      letter-spacing: -0.02em;
+    }
+    .hero-name .accent-mark {
+      color: var(--accent);
+      font-style: normal;
+      font-family: var(--sans);
+    }
+    @keyframes springUp {
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    .hero-foot {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr auto;
+      gap: clamp(20px, 4vw, 48px);
+      align-items: end;
+      border-top: 1px solid var(--rule);
+      padding-top: 22px;
+    }
+    .hero-summary {
+      font-size: clamp(1rem, 1.45vw, 1.24rem);
+      line-height: 1.45;
+      color: var(--ink-soft);
+      max-width: 44ch;
+    }
+    .hero-summary strong {
+      color: var(--ink);
+      font-weight: 500;
+    }
+    .hero-meta-grid {
+      font-family: var(--mono);
+      font-size: 11px;
+      line-height: 1.65;
+      color: var(--ink-muted);
+    }
+    .hero-meta-grid strong {
+      color: var(--ink);
+      font-weight: 500;
+    }
+    .kinetic-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 13px 22px;
+      border: 1px solid var(--ink);
+      background: transparent;
+      color: var(--ink);
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.3s var(--spring-bounce), color 0.3s var(--spring), border-color 0.3s ease;
+    }
+    .kinetic-btn::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: var(--accent);
+      transform: translateX(-101%);
+      transition: transform 0.4s var(--spring);
+      z-index: -1;
+    }
+    .kinetic-btn:hover {
+      color: var(--accent-ink);
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .kinetic-btn:hover::after {
+      transform: translateX(0);
+    }
+
+    /* Section Architecture */
+    .chapter {
+      padding: clamp(64px, 9vw, 120px) 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .chapter-head {
+      display: grid;
+      grid-template-columns: 96px 1fr auto;
+      gap: 18px;
+      align-items: baseline;
+      margin-bottom: clamp(32px, 4.5vw, 52px);
+    }
+    .chapter-index {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--accent);
+      letter-spacing: 0.12em;
+    }
+    .chapter-title {
+      font-size: clamp(2.1rem, 4.6vw, 4rem);
+      font-weight: 400;
+      letter-spacing: -0.035em;
+      line-height: 0.98;
+    }
+    .chapter-title em {
+      font-family: var(--serif);
+      font-style: italic;
+      font-weight: 400;
+      font-size: 1.06em;
+    }
+    .chapter-meta {
+      font-family: var(--mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+    }
+
+    /* Scroll Reveal Choreography */
+    .motion-item {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.85s var(--spring), transform 0.85s var(--spring);
+    }
+    .motion-item.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Profile Statement */
+    .statement-grid {
+      display: grid;
+      grid-template-columns: 96px 1.45fr 0.65fr;
+      gap: clamp(20px, 4vw, 56px);
+      align-items: start;
+    }
+    .statement-text {
+      font-size: clamp(1.35rem, 2.5vw, 2.25rem);
+      font-weight: 300;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .statement-text em {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 1.08em;
+      color: var(--accent);
+    }
+    .statement-meta {
+      font-size: 14px;
+      line-height: 1.65;
+      color: var(--ink-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    .kv-list {
+      border-top: 1px solid var(--rule);
+      padding-top: 12px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px 12px;
+      font-family: var(--mono);
+      font-size: 11px;
+    }
+    .kv-list dt {
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .kv-list dd {
+      color: var(--ink);
+      text-align: right;
+    }
+
+    /* Interactive Experience Rows with subtle hover sheen */
+    .ledger {
+      border-top: 1px solid var(--rule-strong);
+    }
+    .ledger-row {
+      border-bottom: 1px solid var(--rule);
+      position: relative;
+      overflow: hidden;
+      background: radial-gradient(480px circle at var(--mx, 50%) var(--my, 50%), var(--spot), transparent 65%);
+    }
+    .ledger-trigger {
+      width: 100%;
+      background: none;
+      border: none;
+      color: inherit;
+      font: inherit;
+      cursor: pointer;
+      display: grid;
+      grid-template-columns: 60px 1.25fr 1.1fr 160px 34px;
+      gap: 16px;
+      align-items: baseline;
+      padding: clamp(22px, 3vw, 34px) 6px;
+      text-align: left;
+    }
+    .ledger-num {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      letter-spacing: 0.08em;
+    }
+    .ledger-co {
+      font-size: clamp(1.65rem, 3.2vw, 2.85rem);
+      font-weight: 400;
+      letter-spacing: -0.03em;
+      transition: transform 0.45s var(--spring), color 0.25s ease;
+    }
+    .ledger-trigger:hover .ledger-co {
+      transform: translateX(10px);
+      color: var(--accent);
+    }
+    .ledger-role {
+      font-size: 14px;
+      color: var(--ink-soft);
+      line-height: 1.35;
+    }
+    .ledger-date {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+    .ledger-icon {
+      font-family: var(--mono);
+      font-size: 18px;
+      text-align: right;
+      color: var(--ink-muted);
+      transition: transform 0.45s var(--spring-bounce), color 0.25s ease;
+    }
+    .ledger-row.open .ledger-icon {
+      transform: rotate(45deg);
+      color: var(--accent);
+    }
+    .ledger-body {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.55s var(--spring);
+    }
+    .ledger-row.open .ledger-body {
+      grid-template-rows: 1fr;
+    }
+    .ledger-inner {
+      overflow: hidden;
+    }
+    .ledger-content {
+      padding: 0 6px clamp(28px, 3.2vw, 40px) 76px;
+      display: grid;
+      grid-template-columns: 1.45fr 0.7fr;
+      gap: clamp(20px, 4vw, 56px);
+    }
+    .ledger-bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+    .ledger-bullets li {
+      font-size: 14.5px;
+      line-height: 1.56;
+      color: var(--ink-soft);
+      padding-left: 20px;
+      position: relative;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 0.45s var(--spring), transform 0.45s var(--spring);
+    }
+    .ledger-row.open .ledger-bullets li {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .ledger-row.open .ledger-bullets li:nth-child(2) { transition-delay: 0.05s; }
+    .ledger-row.open .ledger-bullets li:nth-child(3) { transition-delay: 0.1s; }
+    .ledger-row.open .ledger-bullets li:nth-child(4) { transition-delay: 0.15s; }
+    .ledger-row.open .ledger-bullets li:nth-child(5) { transition-delay: 0.2s; }
+    .ledger-bullets li::before {
+      content: "→";
+      position: absolute;
+      left: 0;
+      font-family: var(--mono);
+      color: var(--accent);
+      font-size: 12px;
+      top: 1px;
+    }
+    .ledger-bullets li strong {
+      color: var(--ink);
+      font-weight: 500;
+    }
+    .ledger-sub {
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px dashed var(--rule-strong);
+    }
+    .ledger-sub-head {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+    .ledger-aside {
+      font-family: var(--mono);
+      font-size: 11px;
+      line-height: 1.78;
+      color: var(--ink-muted);
+    }
+    .ledger-aside .k {
+      display: block;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--ink);
+      margin-top: 12px;
+      margin-bottom: 2px;
+    }
+    .ledger-aside .k:first-child { margin-top: 0; }
+
+    /* Sliding Tabs (Motion Signature) */
+    .tab-bar {
+      position: relative;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 14px;
+      margin-bottom: 28px;
+    }
+    .tab-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      padding: 4px 0;
+      transition: color 0.25s ease;
+    }
+    .tab-btn:hover,
+    .tab-btn.active {
+      color: var(--ink);
+    }
+    .tab-indicator {
+      position: absolute;
+      bottom: -1px;
+      height: 2px;
+      background: var(--accent);
+      left: 0;
+      width: 0;
+      transition: left 0.45s var(--spring), width 0.45s var(--spring);
+    }
+
+    .repertoire-flow {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 12px 28px;
+      line-height: 1.25;
+    }
+    .rep-item {
+      font-size: clamp(1.35rem, 2.8vw, 2.55rem);
+      font-weight: 400;
+      letter-spacing: -0.025em;
+      transition: opacity 0.4s var(--spring), transform 0.45s var(--spring), color 0.25s ease;
+    }
+    .rep-item.serif {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: clamp(1.5rem, 3.1vw, 2.85rem);
+    }
+    .rep-item sup {
+      font-family: var(--mono);
+      font-size: 10px;
+      color: var(--ink-muted);
+      margin-left: 3px;
+      font-style: normal;
+      font-family: var(--mono);
+      vertical-align: super;
+    }
+    .rep-item.dim {
+      opacity: 0.12;
+      transform: translateY(4px) scale(0.97);
+    }
+    .rep-item:not(.dim):hover {
+      color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .rep-caption {
+      margin-top: 26px;
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    /* Kinetic Certifications Sweep */
+    .cert-table {
+      border-top: 1px solid var(--rule-strong);
+    }
+    .cert-line {
+      position: relative;
+      display: grid;
+      grid-template-columns: 52px 1.9fr 0.8fr 130px;
+      gap: 16px;
+      align-items: baseline;
+      padding: 18px 6px;
+      border-bottom: 1px solid var(--rule);
+      overflow: hidden;
+      transition: padding-left 0.4s var(--spring);
+    }
+    .cert-line::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -1px;
+      width: 100%;
+      height: 1px;
+      background: var(--accent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.45s var(--spring);
+    }
+    .cert-line:hover {
+      padding-left: 16px;
+    }
+    .cert-line:hover::after {
+      transform: scaleX(1);
+    }
+    .cert-line:hover .cert-name {
+      color: var(--accent);
+    }
+    .cert-idx {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+    .cert-name {
+      font-size: clamp(1.05rem, 1.7vw, 1.45rem);
+      font-weight: 400;
+      letter-spacing: -0.015em;
+      transition: color 0.25s ease;
+    }
+    .cert-org {
+      font-family: var(--mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-soft);
+    }
+    .cert-yr {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Education & Languages */
+    .base-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: clamp(28px, 5vw, 72px);
+    }
+    .degree-title {
+      font-size: clamp(1.5rem, 2.6vw, 2.3rem);
+      font-weight: 400;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+    .degree-sub {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+    .lang-table { border-top: 1px solid var(--rule); }
+    .lang-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .lang-row span:first-child { font-size: 1.25rem; font-weight: 400; }
+    .lang-row span:last-child {
+      font-family: var(--mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-soft);
+    }
+
+    /* Footer */
+    footer.outro {
+      padding: clamp(64px, 9vw, 124px) clamp(20px, 4vw, 56px) 32px;
+    }
+    .outro-kicker {
+      font-family: var(--mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+    .outro-mail {
+      background: none;
+      border: none;
+      color: var(--ink);
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: clamp(2rem, 5.4vw, 5rem);
+      font-weight: 400;
+      letter-spacing: -0.025em;
+      line-height: 1.04;
+      cursor: pointer;
+      text-align: left;
+      transition: transform 0.35s var(--spring-bounce), color 0.25s ease;
+      word-break: break-word;
+    }
+    .outro-mail:hover {
+      color: var(--accent);
+      transform: translateX(6px);
+    }
+    .outro-copied {
+      display: inline-block;
+      margin-left: 14px;
+      font-family: var(--mono);
+      font-size: 11px;
+      font-style: normal;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      opacity: 0;
+      transform: translateY(6px);
+      transition: opacity 0.25s ease, transform 0.35s var(--spring);
+    }
+    .outro-copied.show { opacity: 1; transform: translateY(0); }
+    .outro-bar {
+      margin-top: clamp(36px, 6vw, 64px);
+      padding-top: 20px;
+      border-top: 1px solid var(--rule-strong);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px 28px;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+    }
+    .outro-bar a:hover, .outro-bar button:hover { color: var(--accent); }
+
+    @media (max-width: 960px) {
+      header.hud { grid-template-columns: 1fr auto; }
+      .hud-chapters { display: none; }
+      .hero-foot, .chapter-head, .statement-grid, .base-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      .ledger-trigger { grid-template-columns: 34px 1fr 24px; gap: 8px 12px; }
+      .ledger-role, .ledger-date { grid-column: 2 / 3; text-align: left; }
+      .ledger-icon { grid-row: 1; grid-column: 3; }
+      .ledger-content { grid-template-columns: 1fr; padding-left: 0; }
+      .cert-line { grid-template-columns: 34px 1fr; gap: 4px 12px; }
+      .cert-org, .cert-yr { grid-column: 2; text-align: left; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+      .motion-item { opacity: 1 !important; transform: none !important; }
+    }
+
+    @media print {
+      html, body { background: #ffffff !important; color: #111111 !important; }
+      .progress-track, .hud-right, .kinetic-btn { display: none !important; }
+      header.hud { position: static; background: none !important; }
+      .ledger-body { grid-template-rows: 1fr !important; }
+      .ledger-bullets li, .motion-item { opacity: 1 !important; transform: none !important; }
+      .hero { min-height: auto; padding: 24px 0; }
+      .chapter { padding: 24px 0; }
+      .hero-name { font-size: 48pt; }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+
+  <header class="hud">
+    <div class="hud-brand">
+      <span class="hud-pulse"></span>
+      <span>Natanael Rosa · Motion CV</span>
+    </div>
+
+    <nav class="hud-chapters" aria-label="Chapters">
+      <a href="#perfil" data-chapter="perfil" data-i18n="nav_1">Perfil</a>
+      <a href="#experiencia" data-chapter="experiencia" data-i18n="nav_2">Trajetória</a>
+      <a href="#stack" data-chapter="stack" data-i18n="nav_3">Stack</a>
+      <a href="#certificacoes" data-chapter="certificacoes" data-i18n="nav_4">Certificações</a>
+      <a href="#contato" data-chapter="contato" data-i18n="nav_5">Contato</a>
+    </nav>
+
+    <div class="hud-right">
+      <span id="scrollPct">00%</span>
+      <span>·</span>
+      <button class="hud-btn active" data-lang="pt" type="button">PT</button>
+      <button class="hud-btn" data-lang="en" type="button">EN</button>
+      <span>·</span>
+      <button class="hud-btn" id="themeBtn" type="button">Dia</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="topo">
+      <div class="hero-top-meta">
+        <span data-i18n="h_edition">Edição 03 / Kinetic Portfolio Resume</span>
+        <span id="clock">CWB — --:--:-- BRT</span>
+      </div>
+
+      <div class="hero-center">
+        <div class="hero-eyebrow">
+          <span data-i18n="h_focus_label">Especialidade:</span>
+          <span class="slot-window" aria-live="polite">
+            <span class="slot-track" id="slotTrack">
+              <span>Web Analytics</span>
+              <span>Business Intelligence</span>
+              <span>IA Aplicada</span>
+              <span>CRO &amp; UX</span>
+              <span>Retail Media</span>
+              <span>Web Analytics</span>
+            </span>
+          </span>
+        </div>
+
+        <h1 class="hero-name" id="heroName">
+          <span class="row"><span class="word">Natanael</span></span>
+          <span class="row"><span class="word">Rosa<span class="accent-mark">.</span></span></span>
+        </h1>
+      </div>
+
+      <div class="hero-foot">
+        <p class="hero-summary" data-i18n="h_summary">
+          <strong>Analista de Dados Pleno &amp; líder de equipe</strong> na i-Cherry. Conecto GA4, GTM Avançado, BigQuery, SQL, Python e <strong>automação com IA</strong> a decisões concretas de performance e ROI.
+        </p>
+
+        <div class="hero-meta-grid">
+          <div><strong data-i18n="hm_base">Base:</strong> Curitiba, PR · Remoto BR</div>
+          <div><strong data-i18n="hm_exp">Experiência:</strong> <span data-i18n="hm_exp_v">4+ anos em Dados &amp; Mídia</span></div>
+          <div><strong data-i18n="hm_cert">Credenciais:</strong> <span data-i18n="hm_cert_v">7 certificações ativas</span></div>
+        </div>
+
+        <a href="#contato" class="kinetic-btn" data-i18n="h_cta">Conversar →</a>
+      </div>
+    </section>
+
+    <section class="chapter motion-item" id="perfil">
+      <div class="chapter-head">
+        <span class="chapter-index">01</span>
+        <h2 class="chapter-title" data-i18n="s1_t">Clareza entre <em>dado &amp; decisão</em></h2>
+        <span class="chapter-meta" data-i18n="s1_m">Perfil Executivo</span>
+      </div>
+
+      <div class="statement-grid">
+        <div></div>
+        <p class="statement-text" data-i18n="s1_p">
+          Do tagueamento técnico em GTM e GA4 à consolidação em BigQuery, Adverity e SQL, transformo sinais dispersos em <em>estratégia acionável</em>. Lidero a pauta do time, automatizo rotinas diárias com Inteligência Artificial e represento a área diretamente junto a clientes e diretoria.
+        </p>
+        <div class="statement-meta">
+          <p data-i18n="s1_side">
+            Bacharel em Comunicação Organizacional pela UTFPR — rigor técnico com leitura executiva limpa.
+          </p>
+          <dl class="kv-list">
+            <dt data-i18n="kv1">Local</dt><dd>Curitiba, PR</dd>
+            <dt data-i18n="kv2">Modelo</dt><dd data-i18n="kv2_v">CLT ou PJ</dd>
+            <dt>GTM</dt><dd data-i18n="kv3_v">Avançado</dd>
+            <dt data-i18n="kv4">Inglês</dt><dd data-i18n="kv4_v">Intermediário</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter motion-item" id="experiencia">
+      <div class="chapter-head">
+        <span class="chapter-index">02</span>
+        <h2 class="chapter-title" data-i18n="s2_t">Trajetória <em>selecionada</em></h2>
+        <span class="chapter-meta" data-i18n="s2_m">Clique para expandir</span>
+      </div>
+
+      <div class="ledger">
+        <article class="ledger-row open">
+          <button class="ledger-trigger" type="button" aria-expanded="true">
+            <span class="ledger-num">01</span>
+            <span class="ledger-co">i-Cherry</span>
+            <span class="ledger-role" data-i18n="r1_role">Analista de Dados Pleno &amp; Líder de Equipe</span>
+            <span class="ledger-date" data-i18n="r1_date">out/2025 – atual</span>
+            <span class="ledger-icon">+</span>
+          </button>
+          <div class="ledger-body">
+            <div class="ledger-inner">
+              <div class="ledger-content">
+                <div>
+                  <ul class="ledger-bullets">
+                    <li data-i18n="r1_b1"><strong>Liderança:</strong> gerencio a pauta analítica da equipe e represento a área diretamente frente aos clientes e à diretoria com foco em performance e ROI.</li>
+                    <li data-i18n="r1_b2"><strong>Automação com IA:</strong> automatizei relatórios e análises diárias integrando Inteligência Artificial para ganho de velocidade e consistência.</li>
+                    <li data-i18n="r1_b3"><strong>Web Analytics &amp; Dados:</strong> extração e tratamento via BigQuery, GA4 e Adverity; validações técnicas de tagueamento (GTM/GA4) garantindo integridade da coleta.</li>
+                    <li data-i18n="r1_b4"><strong>CRO &amp; UX:</strong> análises detalhadas de páginas, pesquisas de mercado e Testes A/B (split test) orientados à conversão.</li>
+                    <li data-i18n="r1_b5"><strong>Visualização:</strong> dashboards interativos em Power BI e apresentações executivas em Canva.</li>
+                  </ul>
+                  <div class="ledger-sub">
+                    <div class="ledger-sub-head">
+                      <span data-i18n="r1_sub">Promoção de: Analista de Dados</span>
+                      <span data-i18n="r1_sub_d">nov/2024 – out/2025</span>
+                    </div>
+                    <ul class="ledger-bullets">
+                      <li data-i18n="r1_sb1">Análise multiplataforma (Google e Meta) com dashboards interativos em Power BI e Looker.</li>
+                      <li data-i18n="r1_sb2">Aplicação de SQL, Python e IA no apoio à construção de modelos preditivos e geração de insights estratégicos.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="ledger-aside">
+                  <span class="k" data-i18n="m_loc">Local</span>
+                  <span data-i18n="r1_loc">Curitiba, PR · Híbrido</span>
+                  <span class="k" data-i18n="m_stack">Stack</span>
+                  GA4 · GTM · BigQuery · Adverity · SQL · Python · Power BI · Looker · Canva · IA
+                  <span class="k" data-i18n="m_dur">Tempo total</span>
+                  <span data-i18n="r1_dur">2 anos e 2 meses</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="ledger-row">
+          <button class="ledger-trigger" type="button" aria-expanded="false">
+            <span class="ledger-num">02</span>
+            <span class="ledger-co">Neodent</span>
+            <span class="ledger-role" data-i18n="r2_role">Marketing Intern | E-commerce</span>
+            <span class="ledger-date" data-i18n="r2_date">ago/2024 – nov/2024</span>
+            <span class="ledger-icon">+</span>
+          </button>
+          <div class="ledger-body">
+            <div class="ledger-inner">
+              <div class="ledger-content">
+                <ul class="ledger-bullets">
+                  <li data-i18n="r2_b1">Análise de dados de E-commerce e indicadores de experiência do cliente para decisões comerciais no canal digital.</li>
+                  <li data-i18n="r2_b2">Relatórios de acompanhamento e análise de campanhas utilizando GA4, Power BI, Looker e SAP BW.</li>
+                  <li data-i18n="r2_b3">Monitoramento proativo e análise exploratória de dados junto às áreas de marketing e atendimento.</li>
+                </ul>
+                <div class="ledger-aside">
+                  <span class="k" data-i18n="m_loc">Local</span>Curitiba, PR
+                  <span class="k" data-i18n="m_stack">Stack</span>GA4 · Power BI · Looker · SAP BW · Excel
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="ledger-row">
+          <button class="ledger-trigger" type="button" aria-expanded="false">
+            <span class="ledger-num">03</span>
+            <span class="ledger-co">Mirum Agency</span>
+            <span class="ledger-role" data-i18n="r3_role">Business Intelligence | Social Intelligence (Estágio)</span>
+            <span class="ledger-date" data-i18n="r3_date">out/2022 – ago/2024</span>
+            <span class="ledger-icon">+</span>
+          </button>
+          <div class="ledger-body">
+            <div class="ledger-inner">
+              <div class="ledger-content">
+                <ul class="ledger-bullets">
+                  <li data-i18n="r3_b1">Monitoramento contínuo de redes sociais e social listening para oportunidades de marca e prevenção de crises.</li>
+                  <li data-i18n="r3_b2">Relatórios de performance de campanhas pagas em Social e métricas de marketing de influência.</li>
+                  <li data-i18n="r3_b3">Manipulação de dados e dashboards com Google Analytics, Looker, BigQuery, Meta Ads e Google Ads.</li>
+                  <li data-i18n="r3_b4">Apoio a rotinas de SAC digital e criação de scripts orientados à experiência do consumidor.</li>
+                </ul>
+                <div class="ledger-aside">
+                  <span class="k" data-i18n="m_loc">Local</span><span data-i18n="r3_loc">Curitiba, PR · Híbrido</span>
+                  <span class="k" data-i18n="m_stack">Stack</span>Looker · BigQuery · GA · Meta Ads · Google Ads
+                  <span class="k" data-i18n="m_dur">Duração</span><span data-i18n="r3_dur">1 ano e 11 meses</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="ledger-row">
+          <button class="ledger-trigger" type="button" aria-expanded="false">
+            <span class="ledger-num">04</span>
+            <span class="ledger-co">Vivo</span>
+            <span class="ledger-role" data-i18n="r4_role">Experiência ao Cliente III · Promoção de Telemarketing</span>
+            <span class="ledger-date" data-i18n="r4_date">out/2018 – jun/2022</span>
+            <span class="ledger-icon">+</span>
+          </button>
+          <div class="ledger-body">
+            <div class="ledger-inner">
+              <div class="ledger-content">
+                <ul class="ledger-bullets">
+                  <li data-i18n="r4_b1">Progressão de atendimento receptivo (suporte técnico, financeiro e upgrade) para atendimento estratégico em redes sociais e perfis institucionais.</li>
+                  <li data-i18n="r4_b2">Negociação, retenção de clientes e personalização de comunicação para públicos de alto alcance, consolidando base em Customer Experience.</li>
+                </ul>
+                <div class="ledger-aside">
+                  <span class="k" data-i18n="m_co">Empresa</span>Telefônica Brasil · Curitiba, PR
+                  <span class="k" data-i18n="m_dur">Duração</span><span data-i18n="r4_dur">3 anos e 9 meses</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="chapter motion-item" id="stack">
+      <div class="chapter-head">
+        <span class="chapter-index">03</span>
+        <h2 class="chapter-title" data-i18n="s3_t">Repertório <em>técnico</em></h2>
+        <span class="chapter-meta" data-i18n="s3_m">Filtro dinâmico</span>
+      </div>
+
+      <div class="tab-bar" id="tabBar" role="tablist">
+        <button class="tab-btn active" data-cat="all" data-i18n="t_all" type="button">Tudo</button>
+        <button class="tab-btn" data-cat="analytics" type="button">Web Analytics</button>
+        <button class="tab-btn" data-cat="bi" data-i18n="t_bi" type="button">Dados &amp; BI</button>
+        <button class="tab-btn" data-cat="ia" data-i18n="t_ia" type="button">IA &amp; CRO</button>
+        <button class="tab-btn" data-cat="midia" data-i18n="t_midia" type="button">Mídia &amp; Retail</button>
+        <span class="tab-indicator" id="tabIndicator"></span>
+      </div>
+
+      <div class="repertoire-flow">
+        <span class="rep-item" data-cat="analytics">GA4</span>
+        <span class="rep-item serif" data-cat="analytics">GTM<sup data-i18n="sup_adv">Avançado</sup></span>
+        <span class="rep-item" data-cat="bi">BigQuery</span>
+        <span class="rep-item serif" data-cat="bi">SQL</span>
+        <span class="rep-item" data-cat="bi">Python</span>
+        <span class="rep-item" data-cat="bi">Power BI</span>
+        <span class="rep-item serif" data-cat="bi">Looker</span>
+        <span class="rep-item" data-cat="bi">Adverity</span>
+        <span class="rep-item" data-cat="ia" data-i18n="sk_ai">Automação com IA</span>
+        <span class="rep-item serif" data-cat="ia" data-i18n="sk_ab">Teste A/B</span>
+        <span class="rep-item" data-cat="ia">UX Analytics</span>
+        <span class="rep-item" data-cat="midia">Amazon Marketing Cloud</span>
+        <span class="rep-item serif" data-cat="midia">Amazon DSP</span>
+        <span class="rep-item" data-cat="midia">Meta Ads</span>
+        <span class="rep-item" data-cat="midia">Google Ads</span>
+        <span class="rep-item" data-cat="analytics">Facebook Pixel</span>
+        <span class="rep-item" data-cat="bi">SAP BW</span>
+        <span class="rep-item serif" data-cat="bi">Excel<sup>LinkedIn ✓</sup></span>
+        <span class="rep-item" data-cat="ia">Data Storytelling</span>
+        <span class="rep-item" data-cat="bi">Canva</span>
+        <span class="rep-item" data-cat="midia">Social Listening</span>
+        <span class="rep-item" data-cat="bi">Airflow<sup data-i18n="sup_b1">básico</sup></span>
+        <span class="rep-item" data-cat="bi">Git<sup data-i18n="sup_b2">básico</sup></span>
+      </div>
+
+      <p class="rep-caption" data-i18n="s3_cap">
+        Microsoft Excel possui selo de aprovação na avaliação de competências do LinkedIn.
+      </p>
+    </section>
+
+    <section class="chapter motion-item" id="certificacoes">
+      <div class="chapter-head">
+        <span class="chapter-index">04</span>
+        <h2 class="chapter-title" data-i18n="s4_t">Certificações <em>ativas</em></h2>
+        <span class="chapter-meta" data-i18n="s4_m">07 credenciais vigentes</span>
+      </div>
+
+      <div class="cert-table">
+        <div class="cert-line"><span class="cert-idx">01</span><span class="cert-name" data-i18n="c1">Certificação Avançada em Soluções Programáticas</span><span class="cert-org">Amazon Ads</span><span class="cert-yr">2026 — 2028</span></div>
+        <div class="cert-line"><span class="cert-idx">02</span><span class="cert-name">Amazon Marketing Cloud (AMC)</span><span class="cert-org">Amazon</span><span class="cert-yr">2026 — 2028</span></div>
+        <div class="cert-line"><span class="cert-idx">03</span><span class="cert-name" data-i18n="c3">Certificação do Google Analytics (GA4)</span><span class="cert-org">Skillshop</span><span class="cert-yr">2026 — 2027</span></div>
+        <div class="cert-line"><span class="cert-idx">04</span><span class="cert-name">Meta Certified Performance Marketing Specialist</span><span class="cert-org">Meta</span><span class="cert-yr">2025 — 2027</span></div>
+        <div class="cert-line"><span class="cert-idx">05</span><span class="cert-name" data-i18n="c5">Certificação em Amazon DSP</span><span class="cert-org">Amazon</span><span class="cert-yr">2025 — 2027</span></div>
+        <div class="cert-line"><span class="cert-idx">06</span><span class="cert-name">Amazon Ads Campaign Planning Certification</span><span class="cert-org">Amazon Ads</span><span class="cert-yr">2025 — 2027</span></div>
+        <div class="cert-line"><span class="cert-idx">07</span><span class="cert-name">Meta Certified Media Buying Professional</span><span class="cert-org">Meta</span><span class="cert-yr">2025 — 2027</span></div>
+      </div>
+    </section>
+
+    <section class="chapter motion-item" id="formacao">
+      <div class="chapter-head">
+        <span class="chapter-index">05</span>
+        <h2 class="chapter-title" data-i18n="s5_t">Formação &amp; <em>idiomas</em></h2>
+        <span class="chapter-meta">Curitiba, PR</span>
+      </div>
+
+      <div class="base-grid">
+        <div>
+          <h3 class="degree-title" data-i18n="edu_t">Bacharelado em Comunicação Organizacional</h3>
+          <p class="degree-sub">Universidade Tecnológica Federal do Paraná — UTFPR &nbsp;·&nbsp; 2018 – 2024</p>
+        </div>
+        <div class="lang-table">
+          <div class="lang-row"><span data-i18n="l_pt">Português</span><span data-i18n="l_pt_v">Nativo</span></div>
+          <div class="lang-row"><span data-i18n="l_en">Inglês</span><span data-i18n="l_en_v">Intermediário</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="outro motion-item" id="contato">
+    <div class="outro-kicker" data-i18n="s6_k">06 / Vamos conversar</div>
+    <button class="outro-mail" id="copyMail" type="button">
+      natanaelrosaaaaa@gmail.com<span class="outro-copied" id="copyMsg" data-i18n="copied">Copiado ✓</span>
+    </button>
+
+    <div class="outro-bar">
+      <span>+55 (41) 99202-9441</span>
+      <a href="https://www.linkedin.com/in/natanael-rosa-907262149" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <span data-i18n="f_loc">Curitiba, Paraná — Brasil</span>
+      <button type="button" onclick="window.print()" data-i18n="print_btn" style="background:none;border:none;font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;cursor:pointer;">Imprimir / Salvar PDF</button>
+    </div>
+  </footer>
+
+  <script>
+    const dict = {
+      pt: {
+        nav_1: "Perfil", nav_2: "Trajetória", nav_3: "Stack", nav_4: "Certificações", nav_5: "Contato",
+        h_edition: "Edição 03 / Kinetic Portfolio Resume", h_focus_label: "Especialidade:",
+        h_summary: "<strong>Analista de Dados Pleno &amp; líder de equipe</strong> na i-Cherry. Conecto GA4, GTM Avançado, BigQuery, SQL, Python e <strong>automação com IA</strong> a decisões concretas de performance e ROI.",
+        hm_base: "Base:", hm_exp: "Experiência:", hm_exp_v: "4+ anos em Dados &amp; Mídia", hm_cert: "Credenciais:", hm_cert_v: "7 certificações ativas",
+        h_cta: "Conversar →",
+        s1_t: "Clareza entre <em>dado &amp; decisão</em>", s1_m: "Perfil Executivo",
+        s1_p: "Do tagueamento técnico em GTM e GA4 à consolidação em BigQuery, Adverity e SQL, transformo sinais dispersos em <em>estratégia acionável</em>. Lidero a pauta do time, automatizo rotinas diárias com Inteligência Artificial e represento a área diretamente junto a clientes e diretoria.",
+        s1_side: "Bacharel em Comunicação Organizacional pela UTFPR — rigor técnico com leitura executiva limpa.",
+        kv1: "Local", kv2: "Modelo", kv2_v: "CLT ou PJ", kv3_v: "Avançado", kv4: "Inglês", kv4_v: "Intermediário",
+        s2_t: "Trajetória <em>selecionada</em>", s2_m: "Clique para expandir",
+        r1_role: "Analista de Dados Pleno &amp; Líder de Equipe", r1_date: "out/2025 – atual",
+        r1_b1: "<strong>Liderança:</strong> gerencio a pauta analítica da equipe e represento a área diretamente frente aos clientes e à diretoria com foco em performance e ROI.",
+        r1_b2: "<strong>Automação com IA:</strong> automatizei relatórios e análises diárias integrando Inteligência Artificial para ganho de velocidade e consistência.",
+        r1_b3: "<strong>Web Analytics &amp; Dados:</strong> extração e tratamento via BigQuery, GA4 e Adverity; validações técnicas de tagueamento (GTM/GA4) garantindo integridade da coleta.",
+        r1_b4: "<strong>CRO &amp; UX:</strong> análises detalhadas de páginas, pesquisas de mercado e Testes A/B (split test) orientados à conversão.",
+        r1_b5: "<strong>Visualização:</strong> dashboards interativos em Power BI e apresentações executivas em Canva.",
+        r1_sub: "Promoção de: Analista de Dados", r1_sub_d: "nov/2024 – out/2025",
+        r1_sb1: "Análise multiplataforma (Google e Meta) com dashboards interativos em Power BI e Looker.",
+        r1_sb2: "Aplicação de SQL, Python e IA no apoio à construção de modelos preditivos e geração de insights estratégicos.",
+        r1_loc: "Curitiba, PR · Híbrido", r1_dur: "2 anos e 2 meses",
+        r2_role: "Marketing Intern | E-commerce", r2_date: "ago/2024 – nov/2024",
+        r2_b1: "Análise de dados de E-commerce e indicadores de experiência do cliente para decisões comerciais no canal digital.",
+        r2_b2: "Relatórios de acompanhamento e análise de campanhas utilizando GA4, Power BI, Looker e SAP BW.",
+        r2_b3: "Monitoramento proativo e análise exploratória de dados junto às áreas de marketing e atendimento.",
+        r3_role: "Business Intelligence | Social Intelligence (Estágio)", r3_date: "out/2022 – ago/2024",
+        r3_b1: "Monitoramento contínuo de redes sociais e social listening para oportunidades de marca e prevenção de crises.",
+        r3_b2: "Relatórios de performance de campanhas pagas em Social e métricas de marketing de influência.",
+        r3_b3: "Manipulação de dados e dashboards com Google Analytics, Looker, BigQuery, Meta Ads e Google Ads.",
+        r3_b4: "Apoio a rotinas de SAC digital e criação de scripts orientados à experiência do consumidor.",
+        r3_loc: "Curitiba, PR · Híbrido", r3_dur: "1 ano e 11 meses",
+        r4_role: "Experiência ao Cliente III · Promoção de Telemarketing", r4_date: "out/2018 – jun/2022",
+        r4_b1: "Progressão de atendimento receptivo (suporte técnico, financeiro e upgrade) para atendimento estratégico em redes sociais e perfis institucionais.",
+        r4_b2: "Negociação, retenção de clientes e personalização de comunicação para públicos de alto alcance, consolidando base em Customer Experience.",
+        r4_dur: "3 anos e 9 meses",
+        m_loc: "Local", m_stack: "Stack", m_dur: "Tempo total", m_co: "Empresa",
+        s3_t: "Repertório <em>técnico</em>", s3_m: "Filtro dinâmico",
+        t_all: "Tudo", t_bi: "Dados &amp; BI", t_ia: "IA &amp; CRO", t_midia: "Mídia &amp; Retail",
+        sup_adv: "Avançado", sup_b1: "básico", sup_b2: "básico", sk_ai: "Automação com IA", sk_ab: "Teste A/B",
+        s3_cap: "Microsoft Excel possui selo de aprovação na avaliação de competências do LinkedIn.",
+        s4_t: "Certificações <em>ativas</em>", s4_m: "07 credenciais vigentes",
+        c1: "Certificação Avançada em Soluções Programáticas", c3: "Certificação do Google Analytics (GA4)", c5: "Certificação em Amazon DSP",
+        s5_t: "Formação &amp; <em>idiomas</em>", edu_t: "Bacharelado em Comunicação Organizacional",
+        l_pt: "Português", l_pt_v: "Nativo", l_en: "Inglês", l_en_v: "Intermediário",
+        s6_k: "06 / Vamos conversar", copied: "Copiado ✓", f_loc: "Curitiba, Paraná — Brasil", print_btn: "Imprimir / Salvar PDF"
+      },
+      en: {
+        nav_1: "Profile", nav_2: "Experience", nav_3: "Stack", nav_4: "Certifications", nav_5: "Contact",
+        h_edition: "Edition 03 / Kinetic Portfolio Resume", h_focus_label: "Specialty:",
+        h_summary: "<strong>Mid-Level Data Analyst &amp; team lead</strong> at i-Cherry. Connecting GA4, Advanced GTM, BigQuery, SQL, Python, and <strong>AI automation</strong> to measurable performance and ROI.",
+        hm_base: "Base:", hm_exp: "Experience:", hm_exp_v: "4+ years in Data &amp; Media", hm_cert: "Credentials:", hm_cert_v: "7 active certifications",
+        h_cta: "Get in touch →",
+        s1_t: "Clarity between <em>data &amp; decision</em>", s1_m: "Executive Profile",
+        s1_p: "From technical tracking in GTM and GA4 to modeling in BigQuery, Adverity, and SQL, I turn scattered signals into <em>actionable strategy</em>. I lead the team backlog, automate daily workflows with Artificial Intelligence, and represent analytics directly to clients and leadership.",
+        s1_side: "B.A. in Organizational Communication from UTFPR — technical rigor with clean executive readability.",
+        kv1: "Location", kv2: "Contract", kv2_v: "CLT or PJ", kv3_v: "Advanced", kv4: "English", kv4_v: "Intermediate",
+        s2_t: "Selected <em>experience</em>", s2_m: "Click to expand",
+        r1_role: "Mid-Level Data Analyst &amp; Team Lead", r1_date: "Oct 2025 – present",
+        r1_b1: "<strong>Leadership:</strong> manage the team's analytics roadmap and represent the function directly with clients and executives, focused on performance and ROI.",
+        r1_b2: "<strong>AI automation:</strong> automated daily reports and analyses integrating Artificial Intelligence for speed and consistency.",
+        r1_b3: "<strong>Web Analytics &amp; Data:</strong> extraction and processing via BigQuery, GA4, and Adverity; technical tagging validation (GTM/GA4) ensuring data integrity.",
+        r1_b4: "<strong>CRO &amp; UX:</strong> page-level UX analysis, market research, and A/B testing (split tests) aimed at conversion.",
+        r1_b5: "<strong>Visualization:</strong> interactive Power BI dashboards and executive presentations in Canva.",
+        r1_sub: "Promoted from: Data Analyst", r1_sub_d: "Nov 2024 – Oct 2025",
+        r1_sb1: "Cross-platform analysis (Google and Meta) with interactive dashboards in Power BI and Looker.",
+        r1_sb2: "Applied SQL, Python, and AI to support predictive modeling and strategic insights.",
+        r1_loc: "Curitiba, Brazil · Hybrid", r1_dur: "2 years, 2 months",
+        r2_role: "Marketing Intern | E-commerce", r2_date: "Aug 2024 – Nov 2024",
+        r2_b1: "E-commerce data analysis and customer experience metrics for digital commercial decisions.",
+        r2_b2: "Tracking reports and campaign analysis using GA4, Power BI, Looker, and SAP BW.",
+        r2_b3: "Proactive monitoring and exploratory data analysis with marketing and customer care teams.",
+        r3_role: "Business Intelligence | Social Intelligence (Intern)", r3_date: "Oct 2022 – Aug 2024",
+        r3_b1: "Continuous social media monitoring and social listening for brand opportunities and crisis prevention.",
+        r3_b2: "Paid social campaign performance reporting and influencer marketing metrics.",
+        r3_b3: "Data manipulation and dashboards with Google Analytics, Looker, BigQuery, Meta Ads, and Google Ads.",
+        r3_b4: "Supported digital customer care workflows and CX-oriented scripting.",
+        r3_loc: "Curitiba, Brazil · Hybrid", r3_dur: "1 year, 11 months",
+        r4_role: "Customer Experience III · Promoted from Telemarketing", r4_date: "Oct 2018 – Jun 2022",
+        r4_b1: "Progressed from inbound support (technical, billing, upgrades) to strategic social media support for institutional profiles.",
+        r4_b2: "Negotiation, customer retention, and tailored communication for high-reach audiences, building a strong CX foundation.",
+        r4_dur: "3 years, 9 months",
+        m_loc: "Location", m_stack: "Stack", m_dur: "Duration", m_co: "Company",
+        s3_t: "Technical <em>repertoire</em>", s3_m: "Dynamic filter",
+        t_all: "All", t_bi: "Data &amp; BI", t_ia: "AI &amp; CRO", t_midia: "Media &amp; Retail",
+        sup_adv: "Advanced", sup_b1: "basic", sup_b2: "basic", sk_ai: "AI Automation", sk_ab: "A/B Testing",
+        s3_cap: "Microsoft Excel carries LinkedIn's Skill Assessment badge.",
+        s4_t: "Active <em>certifications</em>", s4_m: "07 current credentials",
+        c1: "Advanced Programmatic Solutions Certification", c3: "Google Analytics (GA4) Certification", c5: "Amazon DSP Certification",
+        s5_t: "Education &amp; <em>languages</em>", edu_t: "B.A. in Organizational Communication",
+        l_pt: "Portuguese", l_pt_v: "Native", l_en: "English", l_en_v: "Intermediate",
+        s6_k: "06 / Let's talk", copied: "Copied ✓", f_loc: "Curitiba, Paraná — Brazil", print_btn: "Print / Save PDF"
+      }
+    };
+
+    let lang = "pt";
+    const themeBtn = document.getElementById("themeBtn");
+    function syncThemeBtn() {
+      const dark = document.documentElement.getAttribute("data-theme") === "dark";
+      themeBtn.textContent = lang === "pt" ? (dark ? "Dia" : "Noite") : (dark ? "Light" : "Dark");
+    }
+
+    // Slot roller specialty cycle
+    const slotTrack = document.getElementById("slotTrack");
+    let slotIdx = 0;
+    setInterval(() => {
+      slotIdx = (slotIdx + 1) % 6;
+      slotTrack.style.transition = slotIdx === 0 ? "none" : "transform 0.7s cubic-bezier(0.16, 1, 0.3, 1)";
+      slotTrack.style.transform = `translateY(-${slotIdx * 1.35}em)`;
+    }, 2400);
+
+    // Live Curitiba clock
+    const clockEl = document.getElementById("clock");
+    function tick() {
+      const t = new Date().toLocaleTimeString("pt-BR", { timeZone: "America/Sao_Paulo", hour: "2-digit", minute: "2-digit", second: "2-digit" });
+      clockEl.textContent = `CWB — ${t} BRT`;
+    }
+    tick(); setInterval(tick, 1000);
+
+    // Scroll progress + hero subtle parallax + active chapter tracking
+    const progressFill = document.getElementById("progressFill");
+    const scrollPct = document.getElementById("scrollPct");
+    const heroName = document.getElementById("heroName");
+    const chapters = document.querySelectorAll(".hud-chapters a");
+
+    window.addEventListener("scroll", () => {
+      const y = window.scrollY;
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const p = max > 0 ? Math.min(1, y / max) : 0;
+      progressFill.style.transform = `scaleX(${p})`;
+      scrollPct.textContent = `${String(Math.round(p * 100)).padStart(2, "0")}%`;
+      if (y < window.innerHeight * 1.1) {
+        heroName.style.transform = `translateY(${y * 0.14}px)`;
+      }
+      let current = "";
+      document.querySelectorAll("section[id], footer[id]").forEach((s) => {
+        if (y >= s.offsetTop - 220) current = s.id;
+      });
+      chapters.forEach((a) => a.classList.toggle("active", a.dataset.chapter === current));
+    }, { passive: true });
+
+    // Scroll reveal choreography
+    const revealIO = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          e.target.classList.add("visible");
+          revealIO.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".motion-item").forEach((el) => revealIO.observe(el));
+
+    // Accordion + subtle hover spotlight coordinates
+    document.querySelectorAll(".ledger-row").forEach((row) => {
+      row.addEventListener("mousemove", (e) => {
+        const r = row.getBoundingClientRect();
+        row.style.setProperty("--mx", `${e.clientX - r.left}px`);
+        row.style.setProperty("--my", `${e.clientY - r.top}px`);
+      }, { passive: true });
+      const btn = row.querySelector(".ledger-trigger");
+      btn.addEventListener("click", () => {
+        const open = row.classList.toggle("open");
+        btn.setAttribute("aria-expanded", String(open));
+      });
+    });
+
+    // Sliding tab indicator (Motion signature)
+    const tabBar = document.getElementById("tabBar");
+    const tabBtns = Array.from(tabBar.querySelectorAll(".tab-btn"));
+    const indicator = document.getElementById("tabIndicator");
+    const repItems = document.querySelectorAll(".rep-item");
+
+    function moveIndicator(el) {
+      const br = tabBar.getBoundingClientRect();
+      const r = el.getBoundingClientRect();
+      indicator.style.left = `${r.left - br.left}px`;
+      indicator.style.width = `${r.width}px`;
+    }
+    requestAnimationFrame(() => moveIndicator(tabBtns[0]));
+    window.addEventListener("resize", () => {
+      const active = tabBar.querySelector(".tab-btn.active");
+      if (active) moveIndicator(active);
+    });
+    tabBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        tabBtns.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        moveIndicator(btn);
+        const cat = btn.dataset.cat;
+        repItems.forEach((item) => {
+          item.classList.toggle("dim", !(cat === "all" || item.dataset.cat === cat));
+        });
+      });
+    });
+
+    // Language switch PT / EN
+    document.querySelectorAll("[data-lang]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        lang = btn.dataset.lang;
+        document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const k = el.dataset.i18n;
+          if (dict[lang][k]) el.innerHTML = dict[lang][k];
+        });
+        document.querySelectorAll("[data-lang]").forEach((b) => b.classList.toggle("active", b.dataset.lang === lang));
+        syncThemeBtn();
+        requestAnimationFrame(() => {
+          const active = tabBar.querySelector(".tab-btn.active");
+          if (active) moveIndicator(active);
+        });
+      });
+    });
+
+    // Theme toggle
+    themeBtn.addEventListener("click", () => {
+      const dark = document.documentElement.getAttribute("data-theme") === "dark";
+      document.documentElement.setAttribute("data-theme", dark ? "light" : "dark");
+      syncThemeBtn();
+    });
+
+    // Copy email
+    const copyMail = document.getElementById("copyMail");
+    const copyMsg = document.getElementById("copyMsg");
+    copyMail.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText("natanaelrosaaaaa@gmail.com");
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = "natanaelrosaaaaa@gmail.com";
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+      }
+      copyMsg.classList.add("show");
+      setTimeout(() => copyMsg.classList.remove("show"), 2000);
+    });
+  </script>
+</body>
+</html>
