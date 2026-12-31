@@ -1413,6 +1413,19 @@
       copyMsg.classList.add("show");
       setTimeout(() => copyMsg.classList.remove("show"), 2000);
     });
+
+    // Clean UTM params from the address bar after GA4/GTM has captured them
+    (function () {
+      const params = new URLSearchParams(location.search);
+      const utmKeys = [...params.keys()].filter((k) => k.startsWith("utm_"));
+      if (!utmKeys.length) return;
+      const clean = () => {
+        utmKeys.forEach((k) => params.delete(k));
+        const qs = params.toString();
+        history.replaceState(history.state, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
+      };
+      window.addEventListener("load", () => setTimeout(clean, 2500));
+    })();
   </script>
 </body>
 </html>
